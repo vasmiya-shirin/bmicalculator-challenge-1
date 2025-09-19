@@ -1,0 +1,160 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card container */
+.container {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  width: 100%;
+  border-top: 5px solid #0077ff;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.7rem;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #0077ff;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.radio-group label {
+  font-weight: 400;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  accent-color: #0077ff;
+  cursor: pointer;
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"] {
+  background: #0077ff;
+  color: #fff;
+  font-weight: 600;
+}
+
+button[type="submit"]:hover {
+  background: #005ecc;
+}
+
+button[type="reset"] {
+  background: #f1f1f1;
+  color: #333;
+  font-weight: 500;
+}
+
+button[type="reset"]:hover {
+  background: #e0e0e0;
+}
+
+/* Result box */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  display: none;
+}
+
+.result.success {
+  background: #eafaf1;
+  color: #2d8a5f;
+  border: 1px solid #2d8a5f;
+}
+
+.result.warning {
+  background: #fff7e6;
+  color: #b36b00;
+  border: 1px solid #b36b00;
+}
+
+.result.danger {
+  background: #ffeaea;
+  color: #cc0000;
+  border: 1px solid #cc0000;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  input[type="number"],
+  button {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
